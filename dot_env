@@ -1,0 +1,2 @@
+OPENAI_API_KEY=<your OpenAI API key>
+OPENAI_API_BASE=<url to your OpenAI API endpoint, if not using the default>
